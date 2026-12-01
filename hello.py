@@ -45,6 +45,6 @@ for number, goal in enumerate(learning_goals, start=1):
     print(f"  {number}. {goal}")
 
 print(line())
-print(f"Today's date      : {today.strftime('%d %B %Y')}")
+print(f"Today's date is     : {today.strftime('%d %B %Y')}")
 print(f"Days until 5 Dec 2026: {days_left}")
 print(line("*"))
